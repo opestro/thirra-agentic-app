@@ -133,14 +133,14 @@
 
 **Goal**: Expose REST endpoints for agents, workflows, and plugins.
 
-- [ ] T050 Create API module in `src/api/api.module.ts`
-- [ ] T051 Create invoke agent DTO in `src/api/dto/invoke-agent.dto.ts`
-- [ ] T052 Create create workflow DTO in `src/api/dto/create-workflow.dto.ts`
-- [ ] T053 [P] Implement plugins controller in `src/api/controllers/plugins.controller.ts`
-- [ ] T054 [P] Implement agents controller in `src/api/controllers/agents.controller.ts`
-- [ ] T055 [P] Implement workflows controller in `src/api/controllers/workflows.controller.ts`
-- [ ] T056 Add streaming response support for agent invocation in `src/api/controllers/agents.controller.ts`
-- [ ] T057 Wire API module into app module at `src/app.module.ts`
+- [x] T050 Create API module in `src/api/api.module.ts`
+- [x] T051 Create invoke agent DTO in `src/api/dto/invoke-agent.dto.ts`
+- [x] T052 Create create workflow DTO in `src/api/dto/create-workflow.dto.ts`
+- [x] T053 [P] Implement plugins controller in `src/api/controllers/plugins.controller.ts`
+- [x] T054 [P] Implement agents controller in `src/api/controllers/agents.controller.ts`
+- [x] T055 [P] Implement workflows controller in `src/api/controllers/workflows.controller.ts`
+- [x] T056 Add streaming response support for agent invocation in `src/api/controllers/agents.controller.ts`
+- [x] T057 Wire API module into app module at `src/app.module.ts`
 
 ---
 
