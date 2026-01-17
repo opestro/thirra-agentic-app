@@ -168,12 +168,12 @@
 
 **Goal**: Final integration, documentation, and cleanup.
 
-- [ ] T064 Update root app module to import core module at `src/app.module.ts`
-- [ ] T065 Add environment configuration for LLM API keys in `src/config/` directory
-- [ ] T066 Create configuration module in `src/config/config.module.ts`
-- [ ] T067 Add README documentation for plugin development at `docs/plugin-development.md`
-- [ ] T068 Add example multi-agent workflow in `examples/multi-agent-workflow.ts`
-- [ ] T069 Update root README.md with project overview and quickstart
+- [x] T064 Update root app module to import core module at `src/app.module.ts`
+- [x] T065 Add environment configuration for LLM API keys in `src/config/` directory
+- [x] T066 Create configuration module in `src/config/config.module.ts`
+- [x] T067 Add README documentation for plugin development at `docs/plugin-development.md`
+- [x] T068 Add example multi-agent workflow in `examples/multi-agent-workflow.ts`
+- [x] T069 Update root README.md with project overview and quickstart
 
 ---
 
