@@ -95,12 +95,12 @@
 
 **Goal**: Persist conversation history with configurable storage backends.
 
-- [ ] T033 Create memory plugin interface in `src/plugins/memory/interfaces/memory-plugin.interface.ts`
-- [ ] T034 Define message and session types in `src/plugins/memory/interfaces/memory-plugin.interface.ts`
-- [ ] T035 Create memory module in `src/plugins/memory/memory.module.ts`
-- [ ] T036 Implement in-memory persistence plugin in `src/plugins/memory/implementations/in-memory.plugin.ts`
-- [ ] T037 Add session scoping (user/session/global) in `src/plugins/memory/implementations/in-memory.plugin.ts`
-- [ ] T038 Wire memory module into core module at `src/core/core.module.ts`
+- [x] T033 Create memory plugin interface in `src/plugins/memory/interfaces/memory-plugin.interface.ts`
+- [x] T034 Define message and session types in `src/plugins/memory/interfaces/memory-plugin.interface.ts`
+- [x] T035 Create memory module in `src/plugins/memory/memory.module.ts`
+- [x] T036 Implement in-memory persistence plugin in `src/plugins/memory/implementations/in-memory.plugin.ts`
+- [x] T037 Add session scoping (user/session/global) in `src/plugins/memory/implementations/in-memory.plugin.ts`
+- [x] T038 Wire memory module into core module at `src/core/core.module.ts`
 
 ---
 

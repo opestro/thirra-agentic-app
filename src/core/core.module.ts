@@ -3,6 +3,7 @@ import { PluginRegistryModule } from './plugin-registry/plugin-registry.module';
 import { ToolsModule } from '../plugins/tools/tools.module';
 import { RAGModule } from '../plugins/rag/rag.module';
 import { LLMModule } from '../plugins/llm/llm.module';
+import { MemoryModule } from '../plugins/memory/memory.module';
 
 /**
  * Core module for the AI Agentic Plugin Infrastructure.
@@ -14,12 +15,25 @@ import { LLMModule } from '../plugins/llm/llm.module';
  * - ToolsModule: For tool plugin management and execution
  * - RAGModule: For RAG plugin management and document search
  * - LLMModule: For LLM provider management and chat completions
+ * - MemoryModule: For conversation history and session management
  * - AgentModule: For agent execution engine
  * - WorkflowModule: For multi-agent orchestration
  */
 @Module({
-  imports: [PluginRegistryModule, ToolsModule, RAGModule, LLMModule],
+  imports: [
+    PluginRegistryModule,
+    ToolsModule,
+    RAGModule,
+    LLMModule,
+    MemoryModule,
+  ],
   providers: [],
-  exports: [PluginRegistryModule, ToolsModule, RAGModule, LLMModule],
+  exports: [
+    PluginRegistryModule,
+    ToolsModule,
+    RAGModule,
+    LLMModule,
+    MemoryModule,
+  ],
 })
 export class CoreModule {}
