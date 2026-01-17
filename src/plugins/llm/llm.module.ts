@@ -1,4 +1,5 @@
 import { Module } from '@nestjs/common';
+import { OpenAIPlugin } from './implementations/openai.plugin';
 
 /**
  * LLM Module
@@ -18,7 +19,7 @@ import { Module } from '@nestjs/common';
  * This module is exported to allow other modules to access LLM capabilities.
  */
 @Module({
-  providers: [],
-  exports: [],
+  providers: [OpenAIPlugin],
+  exports: [OpenAIPlugin],
 })
 export class LLMModule {}

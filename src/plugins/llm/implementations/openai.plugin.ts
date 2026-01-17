@@ -86,7 +86,7 @@ export class OpenAIPlugin implements ILLMPlugin {
   private defaultModel = 'gpt-4o-mini';
   private baseUrl: string | undefined;
 
-  // eslint-disable-next-line @typescript-eslint/require-await, @typescript-eslint/no-unused-vars
+  // eslint-disable-next-line @typescript-eslint/require-await
   async initialize(config?: Record<string, unknown>): Promise<void> {
     if (config) {
       const parsed = this.metadata.configSchema.parse(config) as {
@@ -258,6 +258,7 @@ export class OpenAIPlugin implements ILLMPlugin {
    * Mock chat completion for development.
    * Will be replaced with actual OpenAI API calls.
    */
+  /* eslint-disable @typescript-eslint/no-unused-vars */
   private async mockChatCompletion(
     messages: ChatMessage[],
     _options?: CompletionOptions,
@@ -267,7 +268,6 @@ export class OpenAIPlugin implements ILLMPlugin {
       setTimeout(resolve, 500 + Math.random() * 500),
     );
 
-    const lastMessage = messages[messages.length - 1];
     const responses = [
       'Hello! I am an AI assistant. How can I help you today?',
       'I understand your question. Let me provide a helpful response.',
@@ -283,9 +283,10 @@ export class OpenAIPlugin implements ILLMPlugin {
    * Mock streaming completion for development.
    * Will be replaced with actual OpenAI streaming.
    */
+
   private async mockStreamCompletion(
     messages: ChatMessage[],
-    _options: CompletionOptions,
+    _options?: CompletionOptions,
   ): Promise<string[]> {
     const chunks: string[] = [];
     const response = await this.mockChatCompletion(messages, _options);

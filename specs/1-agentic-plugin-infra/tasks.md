@@ -82,12 +82,12 @@
 
 **Goal**: Abstract different AI model providers behind a common interface.
 
-- [ ] T027 Create LLM plugin interface in `src/plugins/llm/interfaces/llm-plugin.interface.ts`
-- [ ] T028 Define chat message types and completion options in `src/plugins/llm/interfaces/llm-plugin.interface.ts`
-- [ ] T029 Create LLM module in `src/plugins/llm/llm.module.ts`
-- [ ] T030 [P] Implement OpenAI LLM plugin in `src/plugins/llm/implementations/openai.plugin.ts`
-- [ ] T031 Add streaming response support in `src/plugins/llm/implementations/openai.plugin.ts`
-- [ ] T032 Wire LLM module into core module at `src/core/core.module.ts`
+- [x] T027 Create LLM plugin interface in `src/plugins/llm/interfaces/llm-plugin.interface.ts`
+- [x] T028 Define chat message types and completion options in `src/plugins/llm/interfaces/llm-plugin.interface.ts`
+- [x] T029 Create LLM module in `src/plugins/llm/llm.module.ts`
+- [x] T030 [P] Implement OpenAI LLM plugin in `src/plugins/llm/implementations/openai.plugin.ts`
+- [x] T031 Add streaming response support in `src/plugins/llm/implementations/openai.plugin.ts`
+- [x] T032 Wire LLM module into core module at `src/core/core.module.ts`
 
 ---
 
