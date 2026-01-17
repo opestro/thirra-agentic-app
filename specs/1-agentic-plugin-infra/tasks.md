@@ -115,17 +115,17 @@
 - Workflows route to appropriate agents
 - Execution trace is available
 
-- [ ] T039 [US3] Create agent interface in `src/core/agent/interfaces/agent.interface.ts`
-- [ ] T040 [US3] Create agent module in `src/core/agent/agent.module.ts`
-- [ ] T041 [US3] Implement agent service in `src/core/agent/agent.service.ts`
-- [ ] T042 [US3] Integrate LangGraph state graph in `src/core/agent/agent.service.ts`
-- [ ] T043 [US3] Create workflow state definition in `src/core/workflow/graph/state/workflow-state.ts`
-- [ ] T044 [US3] Create workflow graph builder in `src/core/workflow/graph/workflow-graph.builder.ts`
-- [ ] T045 [US3] Create workflow module in `src/core/workflow/workflow.module.ts`
-- [ ] T046 [US3] Implement workflow service in `src/core/workflow/workflow.service.ts`
-- [ ] T047 [US3] Add multi-agent routing logic in `src/core/workflow/workflow.service.ts`
-- [ ] T048 [US3] Add execution tracing/debugging hooks in `src/core/workflow/workflow.service.ts`
-- [ ] T049 [US3] Wire agent and workflow modules into core module at `src/core/core.module.ts`
+- [x] T039 [US3] Create agent interface in `src/core/agent/interfaces/agent.interface.ts`
+- [x] T040 [US3] Create agent module in `src/core/agent/agent.module.ts`
+- [x] T041 [US3] Implement agent service in `src/core/agent/agent.service.ts`
+- [x] T042 [US3] Integrate LangGraph state graph in `src/core/agent/agent.service.ts`
+- [x] T043 [US3] Create workflow state definition in `src/core/workflow/graph/state/workflow-state.ts`
+- [x] T044 [US3] Create workflow graph builder in `src/core/workflow/graph/workflow-graph.builder.ts`
+- [x] T045 [US3] Create workflow module in `src/core/workflow/workflow.module.ts`
+- [x] T046 [US3] Implement workflow service in `src/core/workflow/workflow.service.ts`
+- [x] T047 [US3] Add multi-agent routing logic in `src/core/workflow/workflow.service.ts`
+- [x] T048 [US3] Add execution tracing/debugging hooks in `src/core/workflow/workflow.service.ts`
+- [x] T049 [US3] Wire agent and workflow modules into core module at `src/core/core.module.ts`
 
 ---
 

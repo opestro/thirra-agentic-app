@@ -4,6 +4,8 @@ import { ToolsModule } from '../plugins/tools/tools.module';
 import { RAGModule } from '../plugins/rag/rag.module';
 import { LLMModule } from '../plugins/llm/llm.module';
 import { MemoryModule } from '../plugins/memory/memory.module';
+import { AgentModule } from './agent/agent.module';
+import { WorkflowModule } from './workflow/workflow.module';
 
 /**
  * Core module for the AI Agentic Plugin Infrastructure.
@@ -26,6 +28,8 @@ import { MemoryModule } from '../plugins/memory/memory.module';
     RAGModule,
     LLMModule,
     MemoryModule,
+    AgentModule,
+    WorkflowModule,
   ],
   providers: [],
   exports: [
@@ -34,6 +38,8 @@ import { MemoryModule } from '../plugins/memory/memory.module';
     RAGModule,
     LLMModule,
     MemoryModule,
+    AgentModule,
+    WorkflowModule,
   ],
 })
 export class CoreModule {}
