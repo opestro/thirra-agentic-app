@@ -46,14 +46,14 @@
 - Tool plugins are discovered and registered
 - Tools can be executed with input validation
 
-- [ ] T012 [US1] Create tool plugin interface in `src/plugins/tools/interfaces/tool-plugin.interface.ts`
-- [ ] T013 [US1] Define tool execution result type in `src/plugins/tools/interfaces/tool-plugin.interface.ts`
-- [ ] T014 [US1] Create tools module in `src/plugins/tools/tools.module.ts`
-- [ ] T015 [P] [US1] Implement example calculator tool plugin in `src/plugins/tools/implementations/calculator.plugin.ts`
-- [ ] T016 [P] [US1] Implement example echo tool plugin in `src/plugins/tools/implementations/echo.plugin.ts`
-- [ ] T017 [US1] Create tool executor service in `src/plugins/tools/tool-executor.service.ts`
-- [ ] T018 [US1] Add Zod schema validation for tool inputs in `src/plugins/tools/tool-executor.service.ts`
-- [ ] T019 [US1] Wire tools module into core module at `src/core/core.module.ts`
+- [x] T012 [US1] Create tool plugin interface in `src/plugins/tools/interfaces/tool-plugin.interface.ts`
+- [x] T013 [US1] Define tool execution result type in `src/plugins/tools/interfaces/tool-plugin.interface.ts`
+- [x] T014 [US1] Create tools module in `src/plugins/tools/tools.module.ts`
+- [x] T015 [P] [US1] Implement example calculator tool plugin in `src/plugins/tools/implementations/calculator.plugin.ts`
+- [x] T016 [P] [US1] Implement example echo tool plugin in `src/plugins/tools/implementations/echo.plugin.ts`
+- [x] T017 [US1] Create tool executor service in `src/plugins/tools/tool-executor.service.ts`
+- [x] T018 [US1] Add Zod schema validation for tool inputs in `src/plugins/tools/tool-executor.service.ts`
+- [x] T019 [US1] Wire tools module into core module at `src/core/core.module.ts`
 
 ---
 
@@ -68,13 +68,13 @@
 - Documents can be ingested
 - Semantic search returns relevant results
 
-- [ ] T020 [US2] Create RAG plugin interface in `src/plugins/rag/interfaces/rag-plugin.interface.ts`
-- [ ] T021 [US2] Define document chunk and search result types in `src/plugins/rag/interfaces/rag-plugin.interface.ts`
-- [ ] T022 [US2] Create RAG module in `src/plugins/rag/rag.module.ts`
-- [ ] T023 [US2] Implement basic in-memory RAG plugin in `src/plugins/rag/implementations/in-memory-rag.plugin.ts`
-- [ ] T024 [US2] Add document chunking strategy in `src/plugins/rag/implementations/in-memory-rag.plugin.ts`
-- [ ] T025 [US2] Add similarity search method in `src/plugins/rag/implementations/in-memory-rag.plugin.ts`
-- [ ] T026 [US2] Wire RAG module into core module at `src/core/core.module.ts`
+- [x] T020 [US2] Create RAG plugin interface in `src/plugins/rag/interfaces/rag-plugin.interface.ts`
+- [x] T021 [US2] Define document chunk and search result types in `src/plugins/rag/interfaces/rag-plugin.interface.ts`
+- [x] T022 [US2] Create RAG module in `src/plugins/rag/rag.module.ts`
+- [x] T023 [US2] Implement basic in-memory RAG plugin in `src/plugins/rag/implementations/in-memory-rag.plugin.ts`
+- [x] T024 [US2] Add document chunking strategy in `src/plugins/rag/implementations/in-memory-rag.plugin.ts`
+- [x] T025 [US2] Add similarity search method in `src/plugins/rag/implementations/in-memory-rag.plugin.ts`
+- [x] T026 [US2] Wire RAG module into core module at `src/core/core.module.ts`
 
 ---
 

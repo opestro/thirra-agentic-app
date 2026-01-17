@@ -1,5 +1,7 @@
 import { Module } from '@nestjs/common';
 import { PluginRegistryModule } from './plugin-registry/plugin-registry.module';
+import { ToolsModule } from '../plugins/tools/tools.module';
+import { RAGModule } from '../plugins/rag/rag.module';
 
 /**
  * Core module for the AI Agentic Plugin Infrastructure.
@@ -8,12 +10,14 @@ import { PluginRegistryModule } from './plugin-registry/plugin-registry.module';
  *
  * This module will be extended in future phases to include:
  * - PluginRegistryModule: For plugin discovery and lifecycle management
+ * - ToolsModule: For tool plugin management and execution
+ * - RAGModule: For RAG plugin management and document search
  * - AgentModule: For agent execution engine
  * - WorkflowModule: For multi-agent orchestration
  */
 @Module({
-  imports: [PluginRegistryModule],
+  imports: [PluginRegistryModule, ToolsModule, RAGModule],
   providers: [],
-  exports: [PluginRegistryModule],
+  exports: [PluginRegistryModule, ToolsModule, RAGModule],
 })
 export class CoreModule {}

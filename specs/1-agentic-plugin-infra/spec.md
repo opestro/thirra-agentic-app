@@ -47,7 +47,7 @@ Organizations building AI-powered applications face a fragmented ecosystem where
 - **FR-3.1**: RAG plugins provide document ingestion capabilities
 - **FR-3.2**: RAG plugins provide semantic search/retrieval functionality
 - **FR-3.3**: Different RAG backends can be swapped without code changes
-- **FR-3.4**: RAG plugins support configurable chunking and embedding strategies
+- **FR-3.4**: RAG plugins support configurable chunking strategies; embeddings are provided by LLM plugins (separation of concerns)
 
 ### FR-4: Memory/State Plugin System
 
@@ -66,7 +66,7 @@ Organizations building AI-powered applications face a fragmented ecosystem where
 ### FR-6: Agent Orchestration
 
 - **FR-6.1**: Multiple agents can be composed into workflows
-- **FR-6.2**: Agent workflows support sequential, parallel, and conditional execution
+- **FR-6.2**: Agent workflows support sequential, parallel, and conditional execution; routing uses LLM-based decision making to select appropriate agents
 - **FR-6.3**: Agents can hand off to other agents mid-conversation
 - **FR-6.4**: Orchestration supports observation/debugging hooks
 
@@ -217,6 +217,7 @@ Organizations building AI-powered applications face a fragmented ecosystem where
 - All plugins must conform to defined interfaces
 - Plugin loading happens at application startup (dynamic runtime loading is phase 2)
 - Core platform must remain provider-agnostic
+- API endpoints use API key authentication for MVP (simple header-based validation)
 
 ## Risks
 
@@ -226,3 +227,11 @@ Organizations building AI-powered applications face a fragmented ecosystem where
 | Performance overhead from abstraction | Benchmark critical paths, optimize hot paths        |
 | Breaking changes in plugin interfaces | Version interfaces, maintain backward compatibility |
 | Security vulnerabilities in plugins   | Document security guidelines, future sandboxing     |
+
+## Clarifications
+
+### Session 2026-01-17
+
+- Q: Should RAG plugins compute their own embeddings or rely on LLM plugins? → A: RAG plugins receive embeddings from LLM plugins (separation of concerns, embedding provider is swappable)
+- Q: How should workflow routing determine which agent handles a task? → A: LLM-based routing (an LLM analyzes the task and selects the appropriate agent)
+- Q: What authentication approach should API endpoints use for MVP? → A: API key authentication (simple header-based key validation)
