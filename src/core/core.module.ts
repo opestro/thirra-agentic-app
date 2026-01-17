@@ -8,7 +8,13 @@ import { AgentModule } from './agent/agent.module';
 import { WorkflowModule } from './workflow/workflow.module';
 
 /**
- * Core module for the AI Agentic Plugin Infrastructure.
+ * Development mode provider token.
+ * Used to inject development mode into the application.
+ */
+export const DEV_MODE_TOKEN = 'DEV_MODE';
+
+/**
+ * Core module for AI Agentic Plugin Infrastructure.
  * This module provides the foundational infrastructure for plugin management,
  * agent orchestration, and workflow execution.
  *
@@ -31,7 +37,14 @@ import { WorkflowModule } from './workflow/workflow.module';
     AgentModule,
     WorkflowModule,
   ],
-  providers: [],
+  providers: [
+    {
+      provide: DEV_MODE_TOKEN,
+      useValue:
+        process.env.NODE_ENV === 'development' ||
+        process.env.DEV_MODE === 'true',
+    },
+  ],
   exports: [
     PluginRegistryModule,
     ToolsModule,

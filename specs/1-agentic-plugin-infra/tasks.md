@@ -155,12 +155,12 @@
 - Plugins can be validated before registration
 - Documentation is generated from metadata
 
-- [ ] T058 [US4] Create plugin template files in `src/plugins/templates/`
-- [ ] T059 [US4] Create tool plugin template in `src/plugins/templates/tool.template.ts`
-- [ ] T060 [US4] Create RAG plugin template in `src/plugins/templates/rag.template.ts`
-- [ ] T061 [US4] Implement plugin validator utility in `src/core/plugin-registry/plugin-validator.service.ts`
-- [ ] T062 [US4] Add interface compliance checks in `src/core/plugin-registry/plugin-validator.service.ts`
-- [ ] T063 [US4] Add local development mode flag in `src/core/core.module.ts`
+- [x] T058 [US4] Create plugin template files in `src/plugins/templates/`
+- [x] T059 [US4] Create tool plugin template in `src/plugins/templates/tool.template.ts`
+- [x] T060 [US4] Create RAG plugin template in `src/plugins/templates/rag.template.ts`
+- [x] T061 [US4] Implement plugin validator utility in `src/core/plugin-registry/plugin-validator.service.ts`
+- [x] T062 [US4] Add interface compliance checks in `src/core/plugin-registry/plugin-validator.service.ts`
+- [x] T063 [US4] Add local development mode flag in `src/core/core.module.ts`
 
 ---
 
